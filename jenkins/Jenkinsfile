@@ -26,5 +26,10 @@ pipeline {
                 echo 'Job Complete! TEST'
             }
         }
+        stage('MultiBranch') {
+            steps {
+                echo 'This is a test for the multibranch section!'
+            }
+        }    
     }
 }
